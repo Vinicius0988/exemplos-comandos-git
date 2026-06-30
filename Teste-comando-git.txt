@@ -1,1 +1,4 @@
-Preciso comitar este texto aqui
+Preciso commitar este texto aqui
+
+
+modificação 1.4.2
